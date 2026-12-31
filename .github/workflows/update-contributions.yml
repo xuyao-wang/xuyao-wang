@@ -1,0 +1,37 @@
+name: Update recent contributions
+
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-recent-contributions
+  cancel-in-progress: true
+
+jobs:
+  update-dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Regenerate contribution dashboard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/generate_contributions.mjs
+
+      - name: Commit dashboard changes
+        run: |
+          if git diff --quiet -- assets/contributions.svg; then
+            echo "Contribution dashboard is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions.svg
+          git commit -m "chore: update contribution dashboard"
+          git push
