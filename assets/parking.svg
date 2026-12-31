@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 182" width="400" height="182" role="img" aria-labelledby="title">
+  <title id="title">Hybrid A* parking in MATLAB</title>
+  <style>
+    svg { font-family: -apple-system, 'Segoe UI', Arial, sans-serif; color: #475569; }
+    .frame { fill: #fff; stroke: #d0d7de; }
+    .scene { fill: #eff6ff; }
+    .line { stroke: #9db8d9; }
+    .accent { fill: #196bcf; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #c9d1d9; }
+      .frame { fill: #0d1117; stroke: #3d444d; }
+      .scene { fill: #122339; }
+      .line { stroke: #496b91; }
+      .accent { fill: #69afff; }
+    }
+  </style>
+  <rect class="frame" x="0.5" y="0.5" width="399" height="181" rx="10"/>
+  <g class="accent" font-size="19" font-weight="600">
+    <text x="19" y="31">Hybrid A* parking</text>
+    <text x="381" y="30" font-size="13" text-anchor="end">MATLAB</text>
+  </g>
+  <rect class="scene" x="18" y="45" width="364" height="76" rx="6"/>
+  <g class="line" fill="none" stroke-width="1.4">
+    <path d="M26 52H374M26 114H374M145 84V114M221 84V114M297 84V114M373 84V114"/>
+  </g>
+  <g fill="#65819f">
+    <rect x="160" y="89" width="46" height="20" rx="6"/>
+    <rect x="312" y="89" width="46" height="20" rx="6"/>
+  </g>
+  <path d="M170 92H193L197 99L193 106H170L167 99ZM322 92H345L349 99L345 106H322L319 99Z" fill="#203955"/>
+  <path d="M174 99H189M326 99H341" stroke="#b1c6dd" stroke-width="14"/>
+  <rect x="236" y="89" width="46" height="20" rx="6" fill="#2f80ed" fill-opacity=".12" stroke="#2f80ed" stroke-dasharray="4 3"/>
+  <path d="M92 66H186C221 66 215 99 251 99" stroke="#2f80ed" stroke-width="2.5" fill="none" stroke-dasharray="6 4"/>
+  <circle cx="259" cy="99" r="4" fill="#2f80ed"/>
+  <g transform="translate(42 56)">
+    <rect width="46" height="20" rx="6" fill="#2f80ed"/>
+    <path d="M10 3H33L37 10L33 17H10L7 10Z" fill="#123e74"/>
+    <rect x="14" y="3" width="15" height="14" rx="2" fill="#91caff"/>
+    <path d="M44 4V8M44 12V16" stroke="white" stroke-width="2"/>
+  </g>
+  <text fill="currentColor" font-size="15" x="19" y="145">Plan a path into a parking space while</text>
+  <text fill="currentColor" font-size="15" x="19" y="165">respecting the vehicle’s turning radius.</text>
+</svg>
